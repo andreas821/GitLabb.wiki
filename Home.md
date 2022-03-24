@@ -1,7 +1,7 @@
 # Welcome to the GitLabb wiki!
 
 - **Projektplanering**
-- **Vision**
+- **Vision** [Se länk](https://github.com/andreas821/GitLabb/wiki/1-Vision)
 - **Krav**
 - **Arkitektur**
 - **Design-Utveckling-Implementation-Drift**
